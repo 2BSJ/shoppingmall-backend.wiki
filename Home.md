@@ -2,7 +2,6 @@
 
 
 ### 회원(UserController) - `/api/user/{url}`
----
 ```
 GET /api/user/{id} -- 아이디 중복체크
 GET /api/user/find/id -- 회원아이디찾기
