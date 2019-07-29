@@ -6,8 +6,8 @@ GET http://cafe24-shoppingmall.com/api/user/find/id
 ### 요청사양
 |Parameter|Description|
 |:---:|:---:|
-|`required` name|중복체크할 아이디의 이름|
-|`required` email|중복체크할 아이디의 이메일|
+|`required` name|찾을 아이디의 이름|
+|`required` email|찾을 아이디의 이메일|
 ### Response Example
 **200 Status** **아이디를 찾았을때**
 ```java
