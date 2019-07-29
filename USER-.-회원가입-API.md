@@ -10,7 +10,7 @@ POST http://cafe24-shoppingmall.com/api/user
 |`required` password|패스워드|
 |`required` name|이름|
 |`required` phoneNumber|핸드폰번호|
-|`required` age|나|
+|`required` age|나이|
 |`required` address|주소|
 |`required` email|이메일|
 |`required` gender|성별|
