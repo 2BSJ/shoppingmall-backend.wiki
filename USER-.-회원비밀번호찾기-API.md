@@ -64,7 +64,6 @@ public ResponseEntity<JSONResult> findPassword(
 
 ### TC CODE
 ```java
-
 	@Test
 	public void testFFindPassword() throws Exception{
 
