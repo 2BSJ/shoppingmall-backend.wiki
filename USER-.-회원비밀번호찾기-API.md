@@ -65,6 +65,9 @@ public ResponseEntity<JSONResult> findPassword(
 ### TC CODE
 ```java
 
+	@Test
+	public void testFFindPassword() throws Exception{
+
 		ResultActions resultActions;		
 		
 		//1. Password 찾기 성공 케이스==================================
