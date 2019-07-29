@@ -6,14 +6,14 @@ POST http://cafe24-shoppingmall.com/api/user
 ### 요청사양
 |Parameter|Description|
 |:---:|:---:|
-|`required` id|아이디|
-|`required` password|패스워드|
-|`required` name|이름|
-|`required` phoneNumber|핸드폰번호|
+|`required``valid` id|아이디|
+|`required``valid` password|패스워드|
+|`required``valid` name|이름|
+|`required``valid` phoneNumber|핸드폰번호|
 |`required` age|나이|
 |`required` address|주소|
-|`required` email|이메일|
-|`required` gender|성별|
+|`required``valid` email|이메일|
+|`required``valid` gender|성별|
 ### Response Example
 **200 Status** **회원가입 성공했을때**
 ```java
