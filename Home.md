@@ -21,3 +21,18 @@ PUT /api/user -- 회원정보수정
 |POST|로그인|/login|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
 |PUT|회원정보수정|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-API)|
 
+### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
+```
+GET /api/admin/category/list -- 카테고리 전체 리스트 불러오기
+GET /api/admin/category/list/{groupNo} -- 카테고리 하위 리스트 불러오기
+GET /api/admin/category/{name} -- 카테고리 이름 중복체크
+
+POST /api/admin/category -- 카테고리 추가
+DELETE /api/user/category -- 카테고리 삭제
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|카테고리 리스트 불러오기|/list|07.18|30m|07.18|30m|[가기]()
+|GET|카테고리 이름 중복체크|/{name}|07.18|30m|07.18|30m|[가기]()
+|POST|카테고리 추가|X|07.19|30m|07.19|30m|[가기]()
+|DELETE|카테고리 삭제|X|07.19|30m|07.19|30m|[가기]()
