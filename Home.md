@@ -20,6 +20,7 @@ PUT /api/user -- 회원정보수정
 |POST|회원가입|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|  
 |POST|로그인|/login|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
 |PUT|회원정보수정|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-API)|  
+* 회원가입 - 400status 추가
 #
 ### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
 ```
