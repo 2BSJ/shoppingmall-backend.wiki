@@ -45,3 +45,11 @@ DELETE /api/user/category -- 카테고리 삭제
  url로 결정
 * 카테고리 이름 중복체크 - PathVariable을 한글로 받을시에 charset - utf-8 인코딩 문제
 * 카테고리 추가 - 최상위카테고리와 하위카테고리 추가를 하나의 메서드로 병합하고 vo의 depth로 mybatis에서 따로 쿼리를 날려줌
+
+#
+### 관리자 상품(AdminProductController) - `/api/admin/product/{url}`
+```
+url 목록
+```
+
+* validation이 ProductVo에 4개걸려있는데 vo를 request받았을때 2가지 변수만 validation 하고싶다면?
