@@ -15,9 +15,9 @@ PUT /api/user -- 회원정보수정
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |GET|아이디 중복체크|/{id}|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC-API)| 
-|GET|회원 아이디 찾기|/find/id|07.17|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%95%84%EC%9D%B4%EB%94%94%EC%B0%BE%EA%B8%B0-API)|
-|GET|회원 비밀번호 찾기|/find/password|07.17|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%B0%BE%EA%B8%B0-API)|
-|POST|회원가입|X|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|  
-|POST|로그인|/login|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
+|GET|회원 아이디 찾기|/find/id|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%95%84%EC%9D%B4%EB%94%94%EC%B0%BE%EA%B8%B0-API)|
+|GET|회원 비밀번호 찾기|/find/password|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%B0%BE%EA%B8%B0-API)|
+|POST|회원가입|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|  
+|POST|로그인|/login|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
 |PUT|회원정보수정|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-API)|
 
