@@ -1,13 +1,13 @@
 # cafe24-shoppingmall 작업계획서🚘
 ### 이슈
 * Test 할때 기본 데이터 삽입과 데이터 확인하려면
- * @Rollback으로는 테스트를 돌리고 난뒤 자신이 테이블에 들어있는 데이터를 직접 확인이 불가능하다. test 리소스에 스키마와 data sql을
+   * @Rollback으로는 테스트를 돌리고 난뒤 자신이 테이블에 들어있는 데이터를 직접 확인이 불가능하다. test 리소스에 스키마와 data sql을
 설정 해놓고 DBConfig에서 test실행 시 스키마와 데이터 생성 후 돌리도록 설정
- * 단점 매 테스트 시마다 스키마와 데이터를 생성하기때문에 속도가 조금 느리다.
+   * 단점 매 테스트 시마다 스키마와 데이터를 생성하기때문에 속도가 조금 느리다.
 * 초기 개발시 Vo에 필드값이 바뀔경우가 많은데 그럴때 마다 getter와 setter을 항상 바꾸고 수정해줘야 되고 getter/setter의 상투적인 코드가 코드의 가독성을 망친다 -> lombok 라이브러리로 해결
 * Controller에서 필요한 파라미터이상으로 받도록 설정되어있는 경우는 어떻게?  
-ex) UserVo에서 아이디를 찾을때 email과 phone만 있으면 되는데 UserVo전체를 넘겨주기엔 별로
-ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다
+ex) UserVo에서 아이디를 찾을때 email과 phone만 있으면 되는데 UserVo전체를 넘겨주기엔 별로  
+ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다  
    * Vo안에 static 내부 클래스를 POST,GET,PUT,DELETE별로 생성하여 필요한 필드만 만들어줌
 ### 회원(UserController) - `/api/user/{url}`
 ```
