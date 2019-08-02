@@ -9,6 +9,10 @@
 ex) UserVo에서 아이디를 찾을때 email과 phone만 있으면 되는데 UserVo전체를 넘겨주기엔 별로  
 ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다  
    * Vo안에 static 내부 클래스를 POST,GET,PUT,DELETE별로 생성하여 필요한 필드만 만들어줌
+* 각 테이블들의 정보의 data를 삭제할땐 어떤방식으로?
+   * 테이블 정보 delete는 update로 구성되어있으며 테이블에 status필드를 두어서 활성화/비활성화 식으로 바꾸었다.
+     on cascade의 경우 참조되어있는 필드를 전부삭제하기때문에 나중에 데이터베이스가 복잡해질수록 위험도는 훨씬 상승한다.
+     update해주는것으로 데이터의 무결성또한 지킬수 있었다.
 ### 회원(UserController) - `/api/user/{url}`
 ```
 GET /api/user/{id} -- 아이디 중복체크
