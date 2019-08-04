@@ -1,7 +1,7 @@
 ## getAdminOrderList(관리자 주문 목록 조회)
 ### URL
 ```
-GET http://cafe24-shoppingmall.com/api/admin/product/{no}
+GET http://cafe24-shoppingmall.com/api/admin/order
 ```
 ### 요청사양
 |Parameter|Description|
