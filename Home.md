@@ -127,6 +127,19 @@ PUT /api/user -- 회원정보수정
 
 #
 
+### 상품(ProductController) - `/api/product/{url}`
+```
+GET /api/product -- 유저 상품 리스트 불러오기 API
+GET /api/product/{no} -- 유저 상품 상세 정보 조회 API
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|유저 상품 리스트 불러오기|X|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
+|GET|유저 상품 상세 정보 조회|/{no}|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
+
+
+#
+
 ##### 3.1 erd 다이어그램 수정 전
 
 <img src='https://github.com/2BSJ/Cafe24-assignment1/blob/master/week1/img/exerd.PNG'>
