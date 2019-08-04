@@ -88,3 +88,17 @@ DELETE /api/admin/product -- 관리자 상품 삭제(update)
 |DELETE|관리자 상품 삭제(update)|X|07.23|1H|07.23|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C-API)|
 
 * 제일 고민이 됬던부분은 옵션쪽 부분이었다 동기방식과 비동기방식중 결정했던건 관리자가 상품등록을 할때 cafe24 관리자 모드와 비슷하게 옵션을 선택하면 프론트에서 옵션을 배합해주고 (이미지 또한) 리스트형식으로 만들어 ProductVo에 포함하여 같이 backend로 보내준다.
+
+#
+### 관리자 유저(AdminProductController) - `/api/admin/user/{url}`
+```
+GET /api/admin/user -- 관리자 유저 리스트 불러오기
+
+DELETE /api/admin/user/{no} -- 관리자 유저 삭제
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|관리자 유저 리스트 불러오기|X|07.24|1H|07.24|1.5H|[가기]()|
+|DELETE|관리자 유저 삭제|/{no}|07.24|1H|07.24|1.5H|[가기]()|
+
+* 
