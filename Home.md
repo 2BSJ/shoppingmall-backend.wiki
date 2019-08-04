@@ -152,10 +152,10 @@ DELETE /api/cart -- 장바구니 상품 삭제 API
 ```
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|GET|장바구니에 상품추가|X|07.27|30m|07.27|30m|[가기]()|
-|GET|장바구니 리스트 불러오기|X|07.27|30m|07.27|30m|[가기]()|
-|PUT|장바구니 상품 수량 수정|X|07.28|30m|07.28|30m|[가기]()|
-|DELETE|장바구니 상품 삭제|X|07.28|30m|07.28|30m|[가기]()|
+|GET|장바구니에 상품추가|X|07.27|30m|07.27|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88%EC%B6%94%EA%B0%80-API)|
+|GET|장바구니 리스트 불러오기|X|07.27|30m|07.27|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)|
+|PUT|장바구니 상품 수량 수정|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88-%EC%88%98%EB%9F%89-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
+|DELETE|장바구니 상품 삭제|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0-API)|
 
 #
 
@@ -170,7 +170,7 @@ PUT /api/order -- 상품 주문 수정하기 API
 ```
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|POST|상품주문|X|07.27|30m|07.27|30m|[가기]()|
-|GET|상품 주문 내역|X|07.27|30m|07.27|30m|[가기]()|
-|GET|상품 상세 주문 내역|X|07.28|30m|07.28|30m|[가기]()|
-|PUT|상품 주문 수정하기|X|07.28|30m|07.28|30m|[가기]()|
+|POST|상품주문|X|07.27|30m|07.27|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-API)|
+|GET|상품 주문 내역|X|07.27|30m|07.27|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-API)|
+|GET|상품 상세 주문 내역|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-API)|
+|PUT|상품 주문 수정하기|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
