@@ -22,29 +22,7 @@ ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다
   * 여러 정보를 수정해야 하는 UPDATE나 INSERT의 경우 DAO에서 여러번 호출하는 방식보다 한번의 접근에 List를 넘겨주어
     session안에서 바로 처리할 수 있도록 성능향상을 기대해보았다.
 
-### 회원(UserController) - `/api/user/{url}`
-```
-GET /api/user/{id} -- 아이디 중복체크
-GET /api/user/find/id -- 회원아이디찾기
-GET /api/user/find/password -- 비밀번호찾기
 
-POST /api/user -- 회원가입
-POST /api/user/login -- 로그인
-
-PUT /api/user -- 회원정보수정
-```
-|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|GET|아이디 중복체크|/{id}|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC-API)| 
-|GET|회원 아이디 찾기|/find/id|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%95%84%EC%9D%B4%EB%94%94%EC%B0%BE%EA%B8%B0-API)|
-|GET|회원 비밀번호 찾기|/find/password|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%B0%BE%EA%B8%B0-API)|
-|POST|회원가입|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|  
-|POST|로그인|/login|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
-|PUT|회원정보수정|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-API)|  
-* 회원가입 - 400status 추가
-* mybatis configuration - setting name="mapUnderscoreToCamelCase" value="true" 추가  
-  ex) reg_date -> regDate로 자동변환
-#
 ### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
 ```
 GET /api/admin/category/list -- 카테고리 전체 리스트 불러오기
@@ -120,7 +98,33 @@ PUT /api/admin/order -- 관리자 주문 수정하기
 |GET|관리자 주문 상세 내역 보기|/{no}|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%83%81%EC%84%B8%EB%82%B4%EC%97%AD-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)|
 |PUT|관리자 주문 수정하기|X|07.25|1H|07.25|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
 
-* 
+*
+
+#
+
+### 회원(UserController) - `/api/user/{url}`
+```
+GET /api/user/{id} -- 아이디 중복체크
+GET /api/user/find/id -- 회원아이디찾기
+GET /api/user/find/password -- 비밀번호찾기
+
+POST /api/user -- 회원가입
+POST /api/user/login -- 로그인
+
+PUT /api/user -- 회원정보수정
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|아이디 중복체크|/{id}|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC-API)| 
+|GET|회원 아이디 찾기|/find/id|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%95%84%EC%9D%B4%EB%94%94%EC%B0%BE%EA%B8%B0-API)|
+|GET|회원 비밀번호 찾기|/find/password|07.16|30m|07.16|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EC%B0%BE%EA%B8%B0-API)|
+|POST|회원가입|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)|  
+|POST|로그인|/login|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)|
+|PUT|회원정보수정|X|07.17|30m|07.17|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-.-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95-API)|  
+* 회원가입 - 400status 추가
+* mybatis configuration - setting name="mapUnderscoreToCamelCase" value="true" 추가  
+  ex) reg_date -> regDate로 자동변환
+
 #
 
 ##### 3.1 erd 다이어그램 수정 전
