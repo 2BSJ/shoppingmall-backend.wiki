@@ -27,7 +27,7 @@ Content type = application/json;charset=UTF-8
 }
 ```
 ### 실제동작코드
-**UserController.java**
+**AdminCategoryController.java**
 ```java
 @ApiOperation(value="카테고리 리스트 불러오기", notes ="카테고리 리스트 불러오기 API")
 @RequestMapping(value={"/list","/list/{groupNo}"} ,method = RequestMethod.GET)
