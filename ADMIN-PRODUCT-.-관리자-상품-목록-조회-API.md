@@ -11,7 +11,7 @@ GET http://cafe24-shoppingmall.com/api/admin/product
 |String displayStatus | 진열 상태 |
 |String salesStatus | 판매 상태|
 ### Response Example
-**200 Status** **카테고리를 추가 하였을때**
+**200 Status** **상품 목록 조회에 성공했을때**
 ```java
 Status = 200
 Error message = null
