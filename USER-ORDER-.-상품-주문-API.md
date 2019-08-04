@@ -9,7 +9,7 @@ POST http://cafe24-shoppingmall.com/api/order
 |OrderVo| 주문 정보 Vo|
 
 ### Response Example
-**200 Status** **삭제 성공 했을때**
+**200 Status** **상품 주문 성공 했을때**
 ```java
 Status = 200
 Error message = null
