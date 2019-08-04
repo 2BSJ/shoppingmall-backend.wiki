@@ -25,7 +25,6 @@ ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다
 ### ✔[exerd 변화과정 보러가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/EXERD-%EB%B3%80%ED%99%94%EA%B3%BC%EC%A0%95)
 #
 ## 작업계획서
-#
 ### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
 ```
 GET /api/admin/category/list -- 카테고리 전체 리스트 불러오기
