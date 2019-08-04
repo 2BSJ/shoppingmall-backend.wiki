@@ -9,7 +9,7 @@ PUT http://cafe24-shoppingmall.com/api/order
 |OrderVo|주문 수정 데이터 Vo|
 
 ### Response Example
-**200 Status** **상세 주문 내역 가져왔을때**
+**200 Status** **상품 주문 수정했을때 성공**
 ```java
 Status = 200
 Error message = null
