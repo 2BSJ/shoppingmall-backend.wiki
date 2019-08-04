@@ -21,6 +21,7 @@ ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다
 * Mybatis의 SqlSession 접근
   * 여러 정보를 수정해야 하는 UPDATE나 INSERT의 경우 DAO에서 여러번 호출하는 방식보다 한번의 접근에 List를 넘겨주어
     session안에서 바로 처리할 수 있도록 성능향상을 기대해보았다.
+* [exerd 변화과정 보러가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/EXERD-%EB%B3%80%ED%99%94%EA%B3%BC%EC%A0%95)
 
 
 ### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
@@ -137,25 +138,4 @@ GET /api/product/{no} -- 유저 상품 상세 정보 조회 API
 |GET|유저 상품 리스트 불러오기|X|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
 |GET|유저 상품 상세 정보 조회|/{no}|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
 
-
 #
-
-##### 3.1 erd 다이어그램 수정 전
-
-<img src='https://github.com/2BSJ/Cafe24-assignment1/blob/master/week1/img/exerd.PNG'>
-
-##### 3.2 erd 다이어그램 version2
-
-<img src='https://github.com/2BSJ/Cafe24-assignment1/blob/master/week1/img/exerd(%EC%88%98%EC%A0%95).PNG'>
-
-  > 수정 전에는 간단히 주문에서 주문내역정보를 가져오면 된다고 생각을했다. 하지만 세개의 상품을 한번에 주문했을경우에 한 주문에 있는 여러 상품들을 볼 수가 없는 상황이어서 주문상세를 중간 테이블로 놓고 옵션정보를 가져와 한 주문에 자신이 주문한 상품의 정보를 볼 수 있도록 수정하였다.
-  또, 옵션상위 테이블을 두고 `사이즈`,`컬러` 등을 둘 수 있게 하고 관리자가 상위 옵션을 선택 후 상품마다 하위옵션(S,M,L,210,220) 등 사이즈를 적게끔 구현하였다.
-  나중에 하위옵션 테이블을 어떻게 두어야할까는 추가구현문제로 남겨두었다.
-
-##### 최종 erd 다이어그램
-<img src='https://github.com/2BSJ/cafe24-shoppingmall/blob/master/Readme%20image/exerd(v2).png'>
-
-  > 옵션 상위 테이블을 두는것이 아니라 ajax방식으로 관리자가 프론트에서 배합한 옵션들을 상품옵션에 추가하는것으로 구현하였다.
-또한 상품에 수정일자를 두고 수정일을 볼 수 있게하고 제일 큰 문제로 삭제문제에 관하여 였는데, 원래 delete를 하게되면 주문상세내역에서
-상품의 키를 외래키로 참조하고있어 주문상세내역의 상품정보를 볼 수가 없는 문제가 있어서 따로 (기록용)varchar 필드를 놔두었었는데
-update로 status필드를 바꾸는 방식으로 하니 위험도는 낮추고 상품정보에 대한 문제또한 자연스레 해결이되어 (기록용)varchar 필드는 제거하고 참조하는 방식으로 다시 바꾸었다.
