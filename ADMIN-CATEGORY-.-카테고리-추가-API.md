@@ -1,7 +1,7 @@
 ## addCategory(카테고리 추가)
 ### URL
 ```
-GET http://cafe24-shoppingmall.com/api/admin/category/{name}
+POST http://cafe24-shoppingmall.com/api/admin/category/{name}
 ```
 ### 요청사양
 |Parameter|Description|
