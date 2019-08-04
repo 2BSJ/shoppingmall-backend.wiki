@@ -1,4 +1,4 @@
-## addProduct(장바구니에 상품추가)
+## getCartList(장바구니 리스트 가져오기)
 ### URL
 ```
 GET http://cafe24-shoppingmall.com/api/cart/{no}
