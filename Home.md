@@ -47,11 +47,11 @@ DELETE /api/user/category -- 카테고리 삭제
 ```
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|GET|카테고리 리스트 불러오기|/list|07.18|30m|07.18|30m|[가기]()|
+|GET|카테고리 리스트 불러오기|/list|07.18|30m|07.18|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-CATEGORY-.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)|
 |||/list/{groupNo}||||||
-|GET|카테고리 이름 중복체크|/{name}|07.18|30m|07.18|30m|[가기]()|
-|POST|카테고리 추가|X|07.19|30m|07.19|30m|[가기]()|
-|DELETE|카테고리 삭제|X|07.19|30m|07.19|30m|[가기]()|
+|GET|카테고리 이름 중복체크|/{name}|07.18|30m|07.18|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-CATEGORY-.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%9D%B4%EB%A6%84-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC-API)|
+|POST|카테고리 추가|X|07.19|30m|07.19|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-CATEGORY-.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%B6%94%EA%B0%80-API)|
+|DELETE|카테고리 삭제|X|07.19|30m|07.19|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-CATEGORY-.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%82%AD%EC%A0%9C-API)|
 
 * 카테고리 리스트 불러오기 - 두개의 메서드에서 하나의 메서드로 병합하고 pathvariable 여부로 상위카테고리를 가져올지 하위를 가져올지
  url로 결정
