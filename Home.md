@@ -105,3 +105,19 @@ DELETE /api/admin/user/{no} -- 관리자 유저 삭제
 |DELETE|관리자 유저 삭제|/{no}|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-USER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%9C%A0%EC%A0%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)|
 
 * User table의 경우에도 삭제에 대해서 delete 하는것이아니라 status필드를 두고 update로 활성화/비활성화 식으로 바꾸었다.
+
+#
+### 관리자 주문(AdminOrderController) - `/api/admin/order/{url}`
+```
+GET /api/admin/order -- 관리자 주문 내역 불러오기
+GET /api/admin/order/{no} -- 관리자 주문 상세 내역 보기
+
+PUT /api/admin/order -- 관리자 주문 수정하기
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|관리자 상품 주문 내역 불러오기|X|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)|
+|GET|관리자 주문 상세 내역 보기|/{no}|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%83%81%EC%84%B8%EB%82%B4%EC%97%AD-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)|
+|PUT|관리자 주문 수정하기|X|07.25|1H|07.25|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
+
+* 
