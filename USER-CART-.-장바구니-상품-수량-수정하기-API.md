@@ -1,4 +1,4 @@
-## addProduct(장바구니에 상품추가)
+## modifyCart(장바구니에 상품수량 수정)
 ### URL
 ```
 PUT http://cafe24-shoppingmall.com/api/cart
