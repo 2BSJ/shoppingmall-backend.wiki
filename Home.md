@@ -98,7 +98,7 @@ DELETE /api/admin/user/{no} -- 관리자 유저 삭제
 ```
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|GET|관리자 유저 리스트 불러오기|X|07.24|1H|07.24|1.5H|[가기]()|
-|DELETE|관리자 유저 삭제|/{no}|07.24|1H|07.24|1.5H|[가기]()|
+|GET|관리자 유저 리스트 불러오기|X|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-USER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)|
+|DELETE|관리자 유저 삭제|/{no}|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-USER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%9C%A0%EC%A0%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)|
 
 * 
