@@ -22,7 +22,7 @@ ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다
   * 여러 정보를 수정해야 하는 UPDATE나 INSERT의 경우 DAO에서 여러번 호출하는 방식보다 한번의 접근에 List를 넘겨주어
     session안에서 바로 처리할 수 있도록 성능향상을 기대해보았다.
 #
-### [exerd 변화과정 보러가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/EXERD-%EB%B3%80%ED%99%94%EA%B3%BC%EC%A0%95)
+* ✔[exerd 변화과정 보러가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/EXERD-%EB%B3%80%ED%99%94%EA%B3%BC%EC%A0%95)
 #
 ### 관리자 카테고리(AdminCateogoryController) - `/api/admin/category/{url}`
 ```
