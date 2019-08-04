@@ -139,6 +139,9 @@ GET /api/product/{no} -- 유저 상품 상세 정보 조회 API
 |GET|유저 상품 리스트 불러오기|X|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
 |GET|유저 상품 상세 정보 조회|/{no}|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
 
+* 테이블을 수정하고 나서는 별다른 문제점이 없었다.
+  리스트를 불러오는 메서드안에 `required=false`의 여러 파라미터를 기반으로 처음에는 모든 상품 리스트를 가져오고 그 뒤에 유저가 검색하거나 원하는 카테고리 등 다양한 옵션을 선택했을때 mybatis 안에서 동적 query로 다양한 조건에 맞는 list가 나오도록 설계해 보았다.
+  category의 경우 상위카테고리를 선택했을땐 같은 groupNo이되 하위 카테고리(선택된 category보다 낮은 depth)를 다 가져오도록 해 놓았다.
 #
 
 ### 장바구니(CartController) - `/api/cart/{url}`
@@ -157,6 +160,7 @@ DELETE /api/cart -- 장바구니 상품 삭제 API
 |PUT|장바구니 상품 수량 수정|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88-%EC%88%98%EB%9F%89-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
 |DELETE|장바구니 상품 삭제|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-CART-.-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0-API)|
 
+* 장바구니의 경우 참조를 하고있는 테이블이 없어 DELETE 시에 update로 status를 바꿔주지않고 바로 delete하는 방식으로 설계하였다.
 #
 
 ### 주문(OrderController) - `/api/order/{url}`
@@ -174,3 +178,5 @@ PUT /api/order -- 상품 주문 수정하기 API
 |GET|상품 주문 내역|X|07.27|30m|07.27|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-API)|
 |GET|상품 상세 주문 내역|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-API)|
 |PUT|상품 주문 수정하기|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
+
+* 주문의 경우 한번의 주문에 처리되는 로직이 많아 생각할 것이 많은 컨트롤러 였다. 지금은 주문부터~상품재고차감까지 트랜잭션 없이 구현해 놓았지만 프론트서버를 구현하면서 트랜잭션까지 구현해볼 계획이다.
