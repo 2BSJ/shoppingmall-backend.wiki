@@ -180,3 +180,6 @@ PUT /api/order -- 상품 주문 수정하기 API
 |PUT|상품 주문 수정하기|X|07.28|30m|07.28|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/USER-ORDER-.-%EC%83%81%ED%92%88-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
 
 * 주문의 경우 한번의 주문에 처리되는 로직이 많아 생각할 것이 많은 컨트롤러 였다. 지금은 주문부터~상품재고차감까지 트랜잭션 없이 구현해 놓았지만 프론트서버를 구현하면서 트랜잭션까지 구현해볼 계획이다.
+
+<img src='https://github.com/2BSJ/cafe24-shoppingmall/blob/master/Readme%20image/swagger-admin.png'>  
+<img src='https://github.com/2BSJ/cafe24-shoppingmall/blob/master/Readme%20image/swagger-user.png'>
