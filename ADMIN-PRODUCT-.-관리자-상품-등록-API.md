@@ -8,7 +8,7 @@ POST http://cafe24-shoppingmall.com/api/admin/product
 |:---:|:---:|
 |ProductVo | 추가할 상품의 정보|
 ### Response Example
-**200 Status** **카테고리를 추가 하였을때**
+**200 Status** **상품등록에 성공했을때**
 ```java
 Status = 200
 Error message = null
@@ -20,7 +20,7 @@ Content type = application/json;charset=UTF-8
 "data" : true
 }
 ```
-**400 Status** **카테고리no가 유효하지 않는 값일때**
+**400 Status** **이상한 param으로 접근했을때**
 ```java
 Status = 400
 Error message = null
