@@ -1,4 +1,4 @@
-# cafe24-shoppingmall 작업계획서🚘
+# cafe24-shoppingmall 작업계획서 및 정리🚘
 ### 이슈
 * Test 할때 기본 데이터 삽입과 데이터 확인하려면
    * @Rollback으로는 테스트를 돌리고 난뒤 자신이 테이블에 들어있는 데이터를 직접 확인이 불가능하다. test 리소스에 스키마와 data sql을
