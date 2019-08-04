@@ -3,16 +3,25 @@
 * Test 할때 기본 데이터 삽입과 데이터 확인하려면
    * @Rollback으로는 테스트를 돌리고 난뒤 자신이 테이블에 들어있는 데이터를 직접 확인이 불가능하다. test 리소스에 스키마와 data sql을
 설정 해놓고 DBConfig에서 test실행 시 스키마와 데이터 생성 후 돌리도록 설정
-   * 단점 매 테스트 시마다 스키마와 데이터를 생성하기때문에 속도가 조금 느리다.
+   * `장점` 일관된 테스트 결과를 항상 확인할 수 있고 다른 테스트와 연관짓기가 쉬움
+   * `단점` 매 테스트 시마다 스키마와 데이터를 생성하기때문에 속도가 조금 느리다.  
+#  
 * 초기 개발시 Vo에 필드값이 바뀔경우가 많은데 그럴때 마다 getter와 setter을 항상 바꾸고 수정해줘야 되고 getter/setter의 상투적인 코드가 코드의 가독성을 망친다 -> lombok 라이브러리로 해결
+#  
 * Controller에서 필요한 파라미터이상으로 받도록 설정되어있는 경우는 어떻게?  
 ex) UserVo에서 아이디를 찾을때 email과 phone만 있으면 되는데 UserVo전체를 넘겨주기엔 별로  
 ex) UserController에서 Create할때 userVo의 key값은 넘길 필요가없다  
-   * Vo안에 static 내부 클래스를 POST,GET,PUT,DELETE별로 생성하여 필요한 필드만 만들어줌
+   * Vo안에 static 내부 클래스를 POST,GET,PUT,DELETE별로 생성하여 필요한 필드만 만들어줌(참고사항)
+#  
 * 각 테이블들의 정보의 data를 삭제할땐 어떤방식으로?
    * 테이블 정보 delete는 update로 구성되어있으며 테이블에 status필드를 두어서 활성화/비활성화 식으로 바꾸었다.
      on cascade의 경우 참조되어있는 필드를 전부삭제하기때문에 나중에 데이터베이스가 복잡해질수록 위험도는 훨씬 상승한다.
-     update해주는것으로 데이터의 무결성또한 지킬수 있었다.
+     update해주는것으로 데이터의 무결성또한 지킬수 있었다.(Product)
+#
+* Mybatis의 SqlSession 접근
+  * 여러 정보를 수정해야 하는 UPDATE나 INSERT의 경우 DAO에서 여러번 호출하는 방식보다 한번의 접근에 List를 넘겨주어
+    session안에서 바로 처리할 수 있도록 성능향상을 기대해보았다.
+
 ### 회원(UserController) - `/api/user/{url}`
 ```
 GET /api/user/{id} -- 아이디 중복체크
@@ -61,7 +70,20 @@ DELETE /api/user/category -- 카테고리 삭제
 #
 ### 관리자 상품(AdminProductController) - `/api/admin/product/{url}`
 ```
-url 목록
-```
+POST /api/admin/product -- 관리자 상품 등록
 
-* validation이 ProductVo에 4개걸려있는데 vo를 request받았을때 2가지 변수만 validation 하고싶다면?
+GET /api/admin/product -- 관리자 상품 목록 조회
+GET /api/admin/product/{no} --관리자 상품 상세 정보 보기
+
+PUT /api/admin/product -- 관리자 상품 상세 정보 수정
+
+DELETE /api/admin/product -- 관리자 상품 삭제(update)
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|POST|관리자 상품 등록|X|07.20|1H|07.20|1.5H|[가기]()|
+|GET|관리자 상품 목록 조회|X|07.20|1H|07.20|1.5H|[가기]()|
+|GET|관리자 상품 상세 정보 보기|X|07.21|1H|07.21|1.5H|[가기]()|
+|PUT|관리자 상품 상세 정보 수정|X|07.21|1H|07.21|1.5H|[가기]()|
+|DELETE|관리자 상품 삭제(update)|X|07.21|1H|07.21|1.5H|[가기]()|
+
