@@ -9,7 +9,7 @@ GET http://cafe24-shoppingmall.com/api/order
 |Long userNo|유저 번호|
 
 ### Response Example
-**200 Status** **삭제 성공 했을때**
+**200 Status** **주문 내역 가져왔을때**
 ```java
 Status = 200
 Error message = null
