@@ -41,6 +41,18 @@ Content type = application/json;charset=UTF-8
 } ]
 }
 ```
+**400 Status**
+```java
+          Status = 400
+    Error message = null
+          Headers = {Content-Type=[application/json;charset=UTF-8]}
+     Content type = application/json;charset=UTF-8
+             Body = {
+  "result" : "fail",
+  "message" : "장바구니 리스트 불러오기가 실패했습니다.",
+  "data" : null
+}
+```
 
 ### 실제동작코드
 **CartController.java**
