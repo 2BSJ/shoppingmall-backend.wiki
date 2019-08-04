@@ -12,7 +12,7 @@ GET http://cafe24-shoppingmall.com/api/admin/order
 |String orderStatus | 배송준비중  b , 배송보류 f, 배송대기 r, 배송중 p , 배송완료 t |
 |String memberStatus | 회원 t, 비회원 f|
 ### Response Example
-**200 Status** **상품 상세정보를 가져왔을때**
+**200 Status** **주문 내역 리스트 가져오기 성공했을때**
 ```java
 Status = 200
 Error message = null
