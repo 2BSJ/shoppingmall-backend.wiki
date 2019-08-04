@@ -89,6 +89,9 @@ DELETE /api/admin/product -- 관리자 상품 삭제(update)
 
 * 제일 고민이 됬던부분은 옵션쪽 부분이었다 동기방식과 비동기방식중 결정했던건 관리자가 상품등록을 할때 cafe24 관리자 모드와 비슷하게 옵션을 선택하면 프론트에서 옵션을 배합해주고 (이미지 또한) 리스트형식으로 만들어 ProductVo에 포함하여 같이 backend로 보내준다.
 
+* 상품삭제의 경우 원래 table에서는 delete로 였지만 table에 status필드를 두어서 활성화/비활성화 식으로 바꾸었다.
+    on cascade의 경우 참조되어있는 필드를 전부삭제하기때문에 나중에 데이터베이스가 복잡해질수록 위험도는 훨씬 상승한다.
+    update해주는것으로 데이터의 무결성또한 지킬수 있었다.(Product)
 #
 ### 관리자 유저(AdminProductController) - `/api/admin/user/{url}`
 ```
@@ -101,4 +104,4 @@ DELETE /api/admin/user/{no} -- 관리자 유저 삭제
 |GET|관리자 유저 리스트 불러오기|X|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-USER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)|
 |DELETE|관리자 유저 삭제|/{no}|07.24|1H|07.24|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-USER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%9C%A0%EC%A0%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)|
 
-* 
+* User table의 경우에도 삭제에 대해서 delete 하는것이아니라 status필드를 두고 update로 활성화/비활성화 식으로 바꾸었다.
