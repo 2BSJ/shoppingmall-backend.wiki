@@ -121,3 +121,6 @@ PUT /api/admin/order -- 관리자 주문 수정하기
 |PUT|관리자 주문 수정하기|X|07.25|1H|07.25|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-ORDER-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-API)|
 
 * 
+#
+#### 최종 erd 다이어그램
+<img src='https://github.com/2BSJ/cafe24-shoppingmall/blob/master/Readme%20image/exerd(v2).png'>
