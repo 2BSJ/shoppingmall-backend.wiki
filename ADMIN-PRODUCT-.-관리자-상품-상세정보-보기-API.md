@@ -8,7 +8,7 @@ GET http://cafe24-shoppingmall.com/api/admin/product/{no}
 |:---:|:---:|
 |Long no | 클릭한 상품의 번호|
 ### Response Example
-**200 Status** **카테고리를 추가 하였을때**
+**200 Status** **상품 상세정보를 가져왔을때**
 ```java
 Status = 200
 Error message = null
@@ -69,6 +69,19 @@ Content type = application/json;charset=UTF-8
 } ],
 "reviewList" : [ ]
 }
+}
+```
+
+**400 Status** **잘못된 상품번호로 접근했을때**
+```java
+Status = 400
+Error message = null
+Headers = {Content-Type=[application/json;charset=UTF-8]}
+Content type = application/json;charset=UTF-8
+   Body = {
+"result" : "fail",
+"message" : "잘못된 요청으로 상품상세정보 조회에 실패하였습니다",
+"data" : null
 }
 ```
 
