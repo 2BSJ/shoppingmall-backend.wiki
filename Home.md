@@ -139,3 +139,37 @@ GET /api/product/{no} -- 유저 상품 상세 정보 조회 API
 |GET|유저 상품 상세 정보 조회|/{no}|07.26|30m|07.26|30m|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/PRODUCT-.-%EC%9C%A0%EC%A0%80-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-API)| 
 
 #
+
+### 장바구니(CartController) - `/api/cart/{url}`
+```
+GET /api/cart -- 장바구니에 상품추가 API
+GET /api/cart/{no} -- 장바구니 리스트 불러오기 API
+
+PUT /api/cart -- 장바구니 상품 수량 수정 API
+
+DELETE /api/cart -- 장바구니 상품 삭제 API
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|GET|장바구니에 상품추가|X|07.27|30m|07.27|30m|[가기]()|
+|GET|장바구니 리스트 불러오기|X|07.27|30m|07.27|30m|[가기]()|
+|PUT|장바구니 상품 수량 수정|X|07.28|30m|07.28|30m|[가기]()|
+|DELETE|장바구니 상품 삭제|X|07.28|30m|07.28|30m|[가기]()|
+
+#
+
+### 주문(OrderController) - `/api/order/{url}`
+```
+POST /api/order -- 상품주문 API
+
+GET /api/order -- 상품 주문 내역 API
+GET /api/order/{no} -- 상품 상세 주문 내역 API
+
+PUT /api/order -- 상품 주문 수정하기 API
+```
+|METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|POST|상품주문|X|07.27|30m|07.27|30m|[가기]()|
+|GET|상품 주문 내역|X|07.27|30m|07.27|30m|[가기]()|
+|GET|상품 상세 주문 내역|X|07.28|30m|07.28|30m|[가기]()|
+|PUT|상품 주문 수정하기|X|07.28|30m|07.28|30m|[가기]()|
