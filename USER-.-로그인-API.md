@@ -1,4 +1,4 @@
-## Join(회원가입)
+## Login(로그인)
 ### URL
 ```
 POST http://cafe24-shoppingmall.com/api/user/login
@@ -61,7 +61,7 @@ public ResponseEntity<JSONResult> login(
   else {
     return ResponseEntity.status(HttpStatus.OK).body(JSONResult.fail("login실패!"));
   }
-  
+
 }
 ```
 
@@ -71,37 +71,37 @@ public ResponseEntity<JSONResult> login(
 public void testCLogin() throws Exception{
   ResultActions resultActions;
   UserVo userVo = new UserVo();		
-  
+
   //1. 로그인 성공 케이스==================================
   userVo.setId("test1");
   userVo.setPassword("test123!!");
-  
+
   resultActions =
   mockMvc
   .perform(post("/api/user/login")
   .contentType(MediaType.APPLICATION_JSON)
   .content(new Gson().toJson(userVo)));
-  
+
   resultActions
   .andDo(print())
   .andExpect(status().isOk())
   .andExpect(jsonPath("$.data.id", is("test1")))
   .andExpect(jsonPath("$.data.gender", is("male")));
-  
+
   //2. 로그인 실패 케이스=================================
   userVo.setId("test1");
   userVo.setPassword("test123");
-  
+
   resultActions =
   mockMvc
   .perform(post("/api/user/login")
   .contentType(MediaType.APPLICATION_JSON)
   .content(new Gson().toJson(userVo)));
-  
+
   resultActions
   .andDo(print())
   .andExpect(status().isOk())
   .andExpect(jsonPath("$.result", is("fail")));
-  
+
 }
 ```
