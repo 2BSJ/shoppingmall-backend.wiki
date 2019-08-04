@@ -1,4 +1,4 @@
-## addProduct(장바구니에 상품추가)
+## deleteCart(장바구니 상품 삭제)
 ### URL
 ```
 DELETE http://cafe24-shoppingmall.com/api/cart
