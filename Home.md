@@ -81,9 +81,9 @@ DELETE /api/admin/product -- 관리자 상품 삭제(update)
 ```
 |METHOD|API 목록|URL|예상일정|예상소요시간|개발일정|개발시간|작업결과서
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|POST|관리자 상품 등록|X|07.20|1H|07.20|1.5H|[가기]()|
-|GET|관리자 상품 목록 조회|X|07.20|1H|07.20|1.5H|[가기]()|
-|GET|관리자 상품 상세 정보 보기|/{no}|07.21|1H|07.21|1.5H|[가기]()|
-|PUT|관리자 상품 상세 정보 수정|X|07.21|1H|07.21|1.5H|[가기]()|
-|DELETE|관리자 상품 삭제(update)|X|07.21|1H|07.21|1.5H|[가기]()|
+|POST|관리자 상품 등록|X|07.20|1H|07.20|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D-API)|
+|GET|관리자 상품 목록 조회|X|07.20|1H|07.20|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API)|
+|GET|관리자 상품 상세 정보 보기|/{no}|07.21|1H|07.21|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4-%EB%B3%B4%EA%B8%B0-API)|
+|PUT|관리자 상품 상세 정보 수정|X|07.21|1H|07.21|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-API)|
+|DELETE|관리자 상품 삭제(update)|X|07.21|1H|07.21|1.5H|[가기](https://github.com/2BSJ/cafe24-shoppingmall/wiki/ADMIN-PRODUCT-.-%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C-API)|
 
